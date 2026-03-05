@@ -1,4 +1,6 @@
 ## Respawn Inhibitor
 This block prevents ghosts from respawning when in a 128-block range of it. The recipe is as follows:
+
 (TODO: add recipe image here)
+
 When the iron trapdoor on top is powered with redstone, the box opens.
