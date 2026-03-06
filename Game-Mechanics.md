@@ -7,8 +7,6 @@ Under normal circumstances, an incorporeal player, or ghost, can respawn using t
 ### Decoherence
 Decoherence can be gained either when a player is killed by a blade enchanted with the Decoherence enchantment, or when a ghost is in range of an active [Respawn Inhibitor](https://github.com/NoIAmNotARobot/thanatos-issue-tracker/wiki/Blocks).
 
-This information is accurate for version 1.1.0.
-
 ## Enchantments
 The mod has two enchantments: Decoherence, explained above, and Truesight. Truesight allows a living player to see ghosts nearby, and allows them to read the chat messages of any ghost on the server.
 
@@ -16,3 +14,5 @@ The mod has two enchantments: Decoherence, explained above, and Truesight. Trues
 Inhabitation allows a ghost to see from the perspective of a living player. Additionally, they can see the health of that player while inhabiting them.
 ### Possession
 A living player can, at any time, hold down the Allow Possession keybind (Backspace by default). This allows any ghosts inhabiting them to possess them. When a ghost presses the Possess keybind (Enter by default), they possess the player they inhabit, provided that player is allowing possession. (Additionally, there are gamerules that can be used to disable possession, allow players to possess each other at all times, etc.)
+
+This information is accurate for version 1.1.0.
