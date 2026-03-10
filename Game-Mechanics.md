@@ -17,8 +17,10 @@ A living player can, at any time, hold down the Allow Possession keybind (Backsp
 
 ## Death Animations
 When the mod is enabled for someone, they can have a death animation which is set per player. There are a few built into the mod, but addons can add more:
-* thanatos:none does nothing, this is the default.
-* thanatos:totem activates the totem of undying effects, besides the reviving.
+* thanatos:none
+* thanatos:totem
+* thanatos:small
+* thanatos:large
 
 <br><br><br>
-This information is accurate for version 1.2.0.
+This information is accurate for version 1.2.1.
