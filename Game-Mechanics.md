@@ -15,5 +15,10 @@ Inhabitation allows a ghost to see from the perspective of a living player. Addi
 ### Possession
 A living player can, at any time, hold down the Allow Possession keybind (Backspace by default). This allows any ghosts inhabiting them to possess them. When a ghost presses the Possess keybind (Enter by default), they possess the player they inhabit, provided that player is allowing possession. (Additionally, there are gamerules that can be used to disable possession, allow players to possess each other at all times, etc.)
 
+## Death Animations
+When the mod is enabled for someone, they can have a death animation which is set per player. There are a few built into the mod, but addons can add more:
+* thanatos:none does nothing, this is the default.
+* thanatos:totem activates the totem of undying effects, besides the reviving.
+
 <br><br><br>
-This information is accurate for version 1.1.0.
+This information is accurate for version 1.2.0.
