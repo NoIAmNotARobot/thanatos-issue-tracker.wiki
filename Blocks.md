@@ -6,4 +6,4 @@ This block prevents ghosts from respawning when in a 64-block range of it. The r
 When the iron trapdoor on top is powered with redstone, the box opens.
 
 <br><br><br>
-This information is accurate for version 1.2.1.
+This information is accurate for version 1.2.2.
