@@ -11,7 +11,7 @@ Decoherence can be gained either when a player is killed by a blade enchanted wi
 The mod has two enchantments: Decoherence, explained above, and Truesight. Truesight allows a living player to see ghosts nearby, and allows them to read the chat messages of any ghost on the server.
 
 ## Inhabitation
-Inhabitation allows a ghost to see from the perspective of a living player. Additionally, they can see the health of that player while inhabiting them.
+Inhabitation allows a ghost to see from the perspective of a living player. Additionally, they can see the health of that player while inhabiting them. Both the ghost preforming the inhabitation and the player being inhabited have a blue tint to their screen.
 ### Possession
 A living player can, at any time, hold down the Allow Possession keybind (Backspace by default). This allows any ghosts inhabiting them to possess them. When a ghost presses the Possess keybind (Enter by default), they possess the player they inhabit, provided that player is allowing possession. (Additionally, there are gamerules that can be used to disable possession, allow players to possess each other at all times, etc.)
 
@@ -19,4 +19,4 @@ A living player can, at any time, hold down the Allow Possession keybind (Backsp
 When the mod is enabled for someone, they can have a death animation which is set per player. There are a few built into the mod, but addons can add more.
 
 <br><br><br>
-This information is accurate for version 1.2.2.
+This information is accurate for version 1.2.3.
